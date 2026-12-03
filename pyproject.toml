@@ -5,7 +5,7 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "MLtools"
 dynamic = ["version"]
-description = "Usefull libraries for Machine Learning"
+description = "Reference notes on the Python libraries and tooling stack"
 readme = "README.md"
 requires-python = ">=3.7"
 license = {text = "Apache-2.0"}
@@ -15,8 +15,8 @@ classifiers = ["Natural Language :: English", "Intended Audience :: Developers",
 dependencies = ['pandas>=2.0', 'altair', 'vega_datasets', 'numpy', 'matplotlib', 'geopandas', 'mitosheet', 'seaborn', 'ipywidgets', 'latexify-py']
 
 [project.urls]
-Repository = "https://github.com/bthek1/MLtools"
-Documentation = "https://bthek1.github.io/MLtools"
+Repository = "https://github.com/bthek1/Python_Docs"
+Documentation = "https://bthek1.github.io/Python_Docs"
 
 [project.entry-points.nbdev]
 MLtools = "MLtools._modidx:d"
@@ -28,5 +28,6 @@ version = {attr = "MLtools.__version__"}
 include = ["MLtools"]
 
 [tool.nbdev]
+title = "Python_Docs"
 custom_sidebar = true
 jupyter_hooks = true

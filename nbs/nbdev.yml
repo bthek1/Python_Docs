@@ -1,14 +1,12 @@
 project:
   output-dir: _docs
-
 website:
-  title: "Python_Docs"
-  site-url: "https://bthek1.github.io/Python_Docs"
-  description: "Reference notes on the Python libraries and tooling stack"
+  title: Python_Docs
+  site-url: https://bthek1.github.io/Python_Docs
+  description: Reference notes on the Python libraries and tooling stack
   repo-branch: main
-  repo-url: "https://github.com/bthek1/Python_Docs"
-
+  repo-url: https://github.com/bthek1/Python_Docs
 format-links:
-  - html
-  - format: commonmark
-    text: Markdown
+- html
+- format: commonmark
+  text: Markdown
